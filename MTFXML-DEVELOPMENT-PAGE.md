@@ -7,7 +7,7 @@ This project supports collaborative development, configuration management and im
 
 Message Text Format (MTF) is required by all DoD Services and NATO for text based information exchanges.  MTF has been developed and maintained since 1995 and was implemented as a native XML defined MIL STD in 2004.  It represents an authoritative data source for the content, format and context of messages used to support military operations and processes.
 
-The original format of MTF as slash delimted text entries is supported and remains interoperable with the XML defined military standards (MIL STD).  XSLT to produce and consume slash delimited messages is provided at :
+The original format of MTF as slash delimited text entries is supported and remains interoperable with the XML defined military standards (MIL STD).  XSLT to produce and consume slash delimited messages is provided at :
 
 LINK TBD.
 
