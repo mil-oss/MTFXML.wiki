@@ -1,7 +1,7 @@
-# MTF XML REFACTOR PROCESS
+###MTF XML REFACTOR PROCESS
 
 
-### 1. Overview
+1. Overview
 
 This process is retained for purposes of verification, testing and maintenance.  It is not necessary for implementers to repeat the effort.
 
@@ -19,21 +19,17 @@ This process is retained for purposes of verification, testing and maintenance.�
 
  g. Messages Re-factor
 
-### 1. Element Name Changes. One of the goals for the re-factor was to minimize impact on current XML Instance documents. In the case of General Text and Heading Information fields the proposed change adds field names which are specific to the required content and eliminate the need to distinguish XML nodes by appending numbers.
+********### ## # 1. Element Name Changes. One of the goals for the re-factor was to minimize impact on current XML Instance documents. In the case of General Text and Heading Information fields the proposed change adds field names which are specific to the required content and eliminate the need to distinguish XML nodes by appending numbers.
 
-### 2. General Text Re-factor.  This only applies to USMTF.  It was implemented in order to include fixed required values in the TextIdentification field using XML extension.  This eliminates all rules specifying these values since they are verified by XML validation.  This reduces the size of the XML Schema and reduces the additional rules implementation requirement.
+2. General Text Re-factor.  This only applies to USMTF.  It was implemented in order to include fixed required values in the TextIdentification field using XML extension.  This eliminates all rules specifying these values since they are verified by XML validation.  This reduces the size of the XML Schema and reduces the additional rules implementation requirement.
 
-### 3. Heading Information Re-factor
+3. Heading Information Re-factor
 
-### 4. Message Identification
+4. Message Identification
 
-This proposed change adds fixed values to the Message XML Schema in order to
+This proposed change adds fixed values to the Message XML Schema in order to allow validation of Standard, MessageTextFormatIdentifier, and VersionOfMessageFormat using XML validation instead of requiring rules.
 
-allow validation of Standard, MessageTextFormatIdentifier, and VersionOfMessageFormat using XML validation instead of
-
-requiring rules.
-
-### 2. Resources
+2. Resources
 
        a. Details
 
@@ -90,201 +86,117 @@ MTFXML
            SetsSpreadsheetToXML.xsl
         Normalization
 
-######## Enumerations.xsl
-
-######## Numerics.xsl
-
-######## Strings.xsl
-
-####### Fields
-
-####### Messages
-
-####### Segments
-
-####### Sets
-
-####### USMTF_GoE
-
-##### NATO_MTF
-
-###### XSD
-
-####### APP-11C-ch1 (Symbolic Link)
-
-This directory contains source XML Schema
-
-######## Consolidated
-
-######### composites.xsd
-
-######### fields.xsd
-
-######### messages.xsd
-
-######### sets.xsd
-
-######## Messages
-
-This directory contains directories with separate XML Schema files for every NATO MTF Message.
-
-####### APP-11C-GoE (Symbolic Link)
-
-This directory contains re-factored XML Schema
-
-######## SeparateMessages
-
-This directory is the target for directories for each message with separate XML Schema
-
-######## SeparateMessagesUnified
-
-This directory This directory is the target for unified XML Schema for each message
-
-######## natomtf_goe_fields.xsd
-
-######## natomtf_goe_messages.xsd
-
-######## natomtf_goe_segments.xsd
-
-######## natomtf_goe_sets.xsd
-
-####### Normalized (Symbolic Link)
-
-######## Decimals.xsd
-
-######## Enumerations.xsd
-
-######## Integers.xsd
-
-######## NormalizedSimpleTypes.xsd
-
-######## Strings.xsd
-
-###### XSLT
-
-####### APP-11C-ch1
-
-######## ConsolidateComposites.xsl
-
-######## ConsolidateFields.xsl
-
-######## ConsolidateMessages.xsl
-
-######## ConsolidateSets.xsl
-
-######## MessageList.xsl
-
-####### APP-11C-GoE
-
-######## NATO_GoE_Fields.xsl
-
-######## NATO_GoE_Messages.xsl
-
-######## NATO_GoE_Segments.xsl
-
-######## NATO_GoE_Sets.xsl
-
-####### Normalization
-
-######## Enumerations.xsl
-
-######## Numerics.xsl
-
-######## Strings.xsl
-
-## c. Proposed Changes
-
-### 1. Deconfliction
-
-#### (a) Set Name De-confliction
-
-##### (1) Spreadsheet
-
-MTFXML/USMTF/XSD/Deconflicted/M201503C0VF-Set Deconfliction.xlsx
-
-##### (2) XML Export
-
-MTFXML/USMTF/XSD/Deconflicted/Set_DeconflictionEXCEL.xml
-
-##### (2) Conversion XSLT
-
-MTFXML/USMTF/XSLT/Deconfliction/SetsSpreadsheetToXML.xsl
-
-##### (3) XML Resource
-
-MTFXML/USMTF/XSD/Deconfliction/Set_Name_Changes.xml
-
-MTFXML/NATO_MTF/XSD/Deconfliction/Set_Name_Changes.xml
-
-#### (b) Segment Name De-confliction
-
-##### (1) Spreadsheet
-
-MTFXML/USMTF/XSD/Deconflicted/M2014-10-C0-F Segment Deconfliction.xlsx
-
-##### (2) Conversion XSLT
-
-MTFXML/USMTF/XSLT/Deconfliction/SegmentsSpreadsheetToXML.xsl
-
-##### (3) XML Resource
-
-MTFXML/USMTF/XSLT/Deconfliction/Segment_Name_Changes.xml
-
-MTFXML/NATO_MTF/XSD/Deconflicted/Set_Name_Changes.xml
-
-### 2. Normalization
-
-#### (a) Field Normalization proposal is a result of detailed analysis which was not automated. This process is not covered in this guidance. The source proposal and results are provided in spreadsheet and XML Schema form. The NormalizedSimpleTypes.xsd XML Schema is used to generate separate files for XSD SimpleTypes which are then used to generate the fields.xsd XML Schema. US and NATO normalizations are largely aligned but there are differences based on content.
-
-#### (b) Proposed Field Name Changes Spreadsheet
+Enumerations.xsl
+Numerics.xsl
+Strings.xsl
+Fields
+Messages
+Segments
+Sets
+USMTF_GoE
+NATO_MTF
+XSD
+APP-11C-ch1 (Symbolic Link) -This directory contains source XML Schema
+Consolidated
+composites.xsd
+fields.xsd
+messages.xsd
+sets.xsd
+Messages.  This directory contains directories with separate XML Schema files for every NATO MTF Message.
+APP-11C-GoE (Symbolic Link).  This directory contains re-factored XML Schema
+
+SeparateMessages. This directory is the target for directories for each message with separate XML Schema
+SeparateMessagesUnified.  This directory This directory is the target for unified XML Schema for each message
+natomtf_goe_fields.xsd
+natomtf_goe_messages.xsd
+natomtf_goe_segments.xsd
+natomtf_goe_sets.xsd
+Normalized (Symbolic Link)
+Decimals.xsd
+Enumerations.xsd
+Integers.xsd
+NormalizedSimpleTypes.xsd
+Strings.xsd
+XSLT
+APP-11C-ch1
+ConsolidateComposites.xsl
+ConsolidateFields.xsl
+ConsolidateMessages.xsl
+ConsolidateSets.xsl
+MessageList.xsl
+APP-11C-GoE
+NATO_GoE_Fields.xsl
+NATO_GoE_Messages.xsl
+NATO_GoE_Segments.xsl
+NATO_GoE_Sets.xsl
+Normalization
+Enumerations.xsl
+Numerics.xsl
+Strings.xsl
+c. Proposed Changes
+1. Deconfliction
+(a) Set Name De-confliction
+(1) Spreadsheet - MTFXML/USMTF/XSD/Deconflicted/M201503C0VF-Set Deconfliction.xlsx
+(2) XML Export - MTFXML/USMTF/XSD/Deconflicted/Set_DeconflictionEXCEL.xml
+(2) Conversion XSLT - MTFXML/USMTF/XSLT/Deconfliction/SetsSpreadsheetToXML.xsl
+(3) XML Resource - MTFXML/USMTF/XSD/Deconfliction/Set_Name_Changes.xml
+                   MTFXML/NATO_MTF/XSD/Deconfliction/Set_Name_Changes.xml
+(b) Segment Name De-confliction
+(1) Spreadsheet - MTFXML/USMTF/XSD/Deconflicted/M2014-10-C0-F Segment Deconfliction.xlsx
+(2) Conversion XSLT - MTFXML/USMTF/XSLT/Deconfliction/SegmentsSpreadsheetToXML.xsl
+
+2. Normalization
+
+(a) Field Normalization proposal is a result of detailed analysis which was not automated. This process is not covered in this guidance. The source proposal and results are provided in spreadsheet and XML Schema form. The NormalizedSimpleTypes.xsd XML Schema is used to generate separate files for XSD SimpleTypes which are then used to generate the fields.xsd XML Schema. US and NATO normalizations are largely aligned but there are differences based on content.
+
+(b) Proposed Field Name Changes Spreadsheet
 
 MTFXML/USMTF/XSD/Normalized/USMC_Proposed_Field_Name_Changes.csv
 
-#### (c) Proposed SimpleType Normalizations
+(c) Proposed SimpleType Normalizations
 
-##### USMTF
+USMTF
 
-###### MTFXML/USMTF/XSD/Normalized/NormalizedSimpleTypes.xsd
+ MTFXML/USMTF/XSD/Normalized/NormalizedSimpleTypes.xsd
 
-##### NATO MTF
+NATO MTF
 
-###### MTFXML/NATO_MTF/XSD/Normalized/NormalizedSimpleTypes.xsd
+MTFXML/NATO_MTF/XSD/Normalized/NormalizedSimpleTypes.xsd
 
-# 3. XSLT Processing
+3. XSLT Processing
 
-## (a) All XSLT files use XSLT 2.0 xsl:document and xsl:result-document elements to specify inputs and outputs instead of requiring that these links be specified at processing time.
+(a) All XSLT files use XSLT 2.0 xsl:document and xsl:result-document elements to specify inputs and outputs instead of requiring that these links be specified at processing time.
 
-## (b) To process XSLT using and IDE or command line it is necessary to designate the main named template. This is uniformly named "main" in every XSLT.
+(b) To process XSLT using and IDE or command line it is necessary to designate the main named template. This is uniformly named "main" in every XSLT.
 
-## (c) XML Schema, XML resources, and results are all programmed to remain in directories which are defined as symbolic links in order to ensure that restricted information is not included in the project. It is important to retain this design.
+(c) XML Schema, XML resources, and results are all programmed to remain in directories which are defined as symbolic links in order to ensure that restricted information is not included in the project. It is important to retain this design.
 
-## (d) All processes need to be executed in the specified order because each XSLT is designed to consume results of prior XSLT.
+(d) All processes need to be executed in the specified order because each XSLT is designed to consume results of prior XSLT.
 
-# 3. Refactored USMTF XML Schema Generation
+3. Refactored USMTF XML Schema Generation
 
-## a. Generate Changes XML
+a. Generate Changes XML
 
-### (1) Run XSLT: MTFXML/USMTF/XSLT/Deconfliction/SegmentsSpreadsheetToXML.xsl
+(1) Run XSLT: MTFXML/USMTF/XSLT/Deconfliction/SegmentsSpreadsheetToXML.xsl
 
-### (2) Run XSLT: MTFXML/USMTF/XSLT/Deconfliction/SetsSpreadsheetToXML.xsl
+(2) Run XSLT: MTFXML/USMTF/XSLT/Deconfliction/SetsSpreadsheetToXML.xsl
 
-## b.
+b.
 
-### (1) Run XSLT: MTFXML/NATO_MTF/XSLT/APP-11C-GoE/NATO_GoE_fields.xsl
+(1) Run XSLT: MTFXML/NATO_MTF/XSLT/APP-11C-GoE/NATO_GoE_fields.xsl
 
-### (2) Run XSLT: MTFXML/NATO_MTF/XSLT/APP-11C-GoE/NATO_GoE_sets.xsl
+(2) Run XSLT: MTFXML/NATO_MTF/XSLT/APP-11C-GoE/NATO_GoE_sets.xsl
 
-### (3) Run XSLT: MTFXML/NATO_MTF/XSLT/APP-11C-GoE/NATO_GoE_segments.xsl
+(3) Run XSLT: MTFXML/NATO_MTF/XSLT/APP-11C-GoE/NATO_GoE_segments.xsl
 
-### (4) Run XSLT: MTFXML/NATO_MTF/XSLT/APP-11C-GoE/NATO_GoE_messages.xsl
+(4) Run XSLT: MTFXML/NATO_MTF/XSLT/APP-11C-GoE/NATO_GoE_messages.xsl
 
-# 4. Refactored NATO XML Schema Generation
+4. Refactored NATO XML Schema Generation
 
-## (1) Run XSLT: MTFXML/USMTF/XSLT/USMTF_GoE/GoE_Fields.xsl
+(1) Run XSLT: MTFXML/USMTF/XSLT/USMTF_GoE/GoE_Fields.xsl
 
-## (2) Run XSLT: MTFXML/USMTF/XSLT/USMTF_GoE/GoE_Fields.xsl
+(2) Run XSLT: MTFXML/USMTF/XSLT/USMTF_GoE/GoE_Fields.xsl
 
-## (3) Run XSLT: MTFXML/USMTF/XSLT/USMTF_GoE/GoE_Fields.xsl
+(3) Run XSLT: MTFXML/USMTF/XSLT/USMTF_GoE/GoE_Fields.xsl
 
-## (4) Run XSLT: MTFXML/USMTF/XSLT/USMTF_GoE/GoE_Fields.xsl
-### ## # ## 
+(4) Run XSLT: MTFXML/USMTF/XSLT/USMTF_GoE/GoE_Fields.xsl
