@@ -30,7 +30,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;<span>(2)&nbsp;&nbsp;</span><span>Original products have been created as spreadsheets.  XSLT is used to convert XML versions of these spreadsheets to XML for further XSLT processing as part of the re-factor.  The conversion XSLT are dependent on Microsoft XML export from Excel but can be adjusted to accomodate any XML format for spreadsheets.  Conversion of Spreadsheets to XML is not included in this process.</span>
 
-&nbsp;&nbsp;&nbsp;&nbsp;<span>(3)&nbsp;&nbsp;</span><span>All analysis and proposed changes has been conducted using USMTF.  No process has been conducted for NATO MTF.  USMTF changes are applied to NATO MTF where matches occur.  USMTF required changes are due to naming conflicts at the global level.  Normalization changes are design recommendations which pertain to re-use of fields.  Of note, NATO MTF does not require naming de-confliction changes.</span>
+&nbsp;&nbsp;&nbsp;&nbsp;<span>(3)&nbsp;&nbsp;</span><span>All analysis and proposed changes has been conducted using USMTF.  No process has been conducted for NATO MTF.  USMTF changes are applied to NATO MTF where matches occur.  USMTF required changes are due to naming conflicts at the global level.  Normalization changes are design recommendations which pertain to re-use of fields.</span>
 
 &nbsp;&nbsp;&nbsp;&nbsp;<span>(4)&nbsp;&nbsp;</span><span>These changes are subjective and subject to approval by standards bodies.  Adjustments to these files will propagate into the final refactored XML Schema.</span>
 
