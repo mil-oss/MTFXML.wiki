@@ -1,4 +1,4 @@
-<span>1.&nbsp;&nbsp;</span><span><u>Overview</u>.&nbsp;&nbsp;</span><span>This process is retained for purposes of verification, testing and maintenance.  It is not necessary for implementers to repeat the effort. This is a work in progress so it is recommended to refresh project files from https://github.com/mil-oss/MTFXML before execution.</span>.
+<span>1.&nbsp;&nbsp;</span><span><u>Overview</u>.&nbsp;&nbsp;</span><span>This process is retained for purposes of verification, testing and maintenance.  It is not necessary for implementers to repeat the effort. This is a work in progress so it is recommended to refresh project files from https://github.com/mil-oss/MTFXML before execution.</span>
 
 <span>&nbsp;&nbsp;&nbsp;a.&nbsp;&nbsp;</span><span>The NormalizedSimpleTypes.xsd file was created using a variety of methods which analyze and compare Regular Expressions. This required subjective decisions which may be adjusted.  The XSLT scripts to accomplish this are in the USMTF/XSLT/Normalization/work directory.</span>
 
