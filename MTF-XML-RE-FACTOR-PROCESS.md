@@ -44,88 +44,88 @@
 
     NATO_MTF
 	    XSD
-		    APP-11C-ch1 (Symbolic Link)
-				Consolidated
-					 composites.xsd
-					 fields.xsd
-					 messages.xsd
-					 sets.xsd
-				 Messages - NATO MTF Source XML Schema
-		    APP-11C-GoE (Symbolic Link)
-			     SeparateMessages: Target for directories for separate XML Schema
-				 SeparateMessagesUnified: Target for unified XML Schema
-					 natomtf_goe_fields.xsd
-					 natomtf_goe_messages.xsd
-					 natomtf_goe_segments.xsd
-					 natomtf_goe_sets.xsd
-			Deconflicted
-				Segment_Name_Changes.xml - copy from USMTF
-				Set_Name_Changes.xml - copy from USMTF
-			Normalized
-				Decimals.xsd
-				Enumerations.xsd
-				Integers.xsd
-				NormalizedSimpleTypes.xsd
-				Strings.xsd
+	       APP-11C-ch1 (Symbolic Link)
+	          Consolidated
+	              composites.xsd
+		      fields.xsd
+		      messages.xsd
+		      sets.xsd
+		 Messages  - NATO MTF Source XML Schema
+		 APP-11C-GoE (Symbolic Link)
+			SeparateMessages: Target for directories for separate XML Schema
+			SeparateMessagesUnified: Target for unified XML Schema
+			natomtf_goe_fields.xsd
+			natomtf_goe_messages.xsd
+			natomtf_goe_segments.xsd
+			natomtf_goe_sets.xsd
+	          Deconflicted (Symbolic Link)
+			Segment_Name_Changes.xml - copy from USMTF
+			Set_Name_Changes.xml - copy from USMTF
+		  Normalized (Symbolic Link)
+			Decimals.xsd
+			Enumerations.xsd
+			Integers.xsd
+			NormalizedSimpleTypes.xsd
+			Strings.xsd
 	    XSLT
 		    APP-11C-ch1
-			    ConsolidateComposites.xsl
-				ConsolidateFields.xsl
-				ConsolidateMessages.xsl
-				ConsolidateSets.xsl
-				MessageList.xsl
-		    APP-11C-GoE
-			    NATO_GoE_Fields.xsl
-				NATO_GoE_Messages.xsl
-				NATO_GoE_Segments.xsl
-				NATO_GoE_Sets.xsl
+			ConsolidateComposites.xsl
+			ConsolidateFields.xsl
+			ConsolidateMessages.xsl
+			ConsolidateSets.xsl
+			MessageList.xsl
+		        APP-11C-GoE
+		NATO_GoE_Fields.xsl
+		        NATO_GoE_Messages.xsl
+			NATO_GoE_Segments.xsl
+			NATO_GoE_Sets.xsl
 		    Normalization
-			    Enumerations.xsl
-				Numerics.xsl
-				Strings.xsl
+		        Enumerations.xsl
+			Numerics.xsl
+			Strings.xsl
     USMTF
 	    XSD
-		    Baseline_Schema
-			     composites.xsd
-				 fields.xsd
-				 messages.xsd
-				 sets.xsd
-				 IC-ISM-v2.xsd
-		    Deconflicted
-				 M2014-10-C0-F Segment Deconfliction.xlsx
-				 M201503C0VF-Set Deconfliction.xlsx
-				 Segment_DeconflictionEXCEL.xml
-				 Segment_Name_Changes.xml
-				 Set_DeconflictionEXCEL.xml
-				 Set_Name_Changes.xml
-		    GoE_Schema
-				 SeparateMessages: Target for directories for separate XML Schema
-				 SeparateMessagesUnified: Target for unified XML Schema
-				 GoE_fields.xsd
-				 GoE_messages.xsd
-				 GoE_segments.xsd
-				 GoE_sets.xsd
-				 IC-ISM-v2.xsd
-		    Normalized
-				 Decimals.xsd
-				 Enumerations.xsd
-				 IC-ISM-v2.xsd
-				 Integers.xsd
-				 NormalizedSimpleTypes.xsd
-				 Strings.xsd
+	       Baseline_Schema (Symbolic Link)
+	       composites.xsd
+	       fields.xsd
+	       messages.xsd
+	       sets.xsd
+	       IC-ISM-v2.xsd
+	       Deconflicted (Symbolic Link)
+	               M2014-10-C0-F Segment Deconfliction.xlsx
+		       M201503C0VF-Set Deconfliction.xlsx
+		       Segment_DeconflictionEXCEL.xml
+		       Segment_Name_Changes.xml
+		       Set_DeconflictionEXCEL.xml
+		       Set_Name_Changes.xml
+	       GoE_Schema (Symbolic Link)
+		      SeparateMessages: Target for directories for separate XML Schema
+		      SeparateMessagesUnified: Target for unified XML Schema
+		      GoE_fields.xsd
+		      GoE_messages.xsd
+		      GoE_segments.xsd
+		      GoE_sets.xsd
+		      IC-ISM-v2.xsd
+		Normalized (Symbolic Link)
+		      Decimals.xsd
+		      Enumerations.xsd
+	              IC-ISM-v2.xsd
+		      Integers.xsd
+		      NormalizedSimpleTypes.xsd
+		      Strings.xsd
 	    XSLT
-		    Deconfliction
-				 SegmentsSpreadsheetToXML.xsl
-				 SetsSpreadsheetToXML.xsl
-		    Normalization
-				 Enumerations.xsl
-				 Numerics.xsl
-				 Strings.xsl
-		    USMTF_GoE
-			     GoE_fields.xsl
-			     GoE_messages.xsl
-			     GoE_segments.xsl
-			     GoE_sets.xsl
+	        Deconfliction
+		      SegmentsSpreadsheetToXML.xsl
+		      SetsSpreadsheetToXML.xsl
+	        Normalization
+		      Enumerations.xsl
+		      Numerics.xsl
+		      Strings.xsl
+	        USMTF_GoE
+	              GoE_fields.xsl
+		      GoE_messages.xsl
+	              GoE_segments.xsl
+		      GoE_sets.xsl
 
 &nbsp;<span>c.&nbsp;&nbsp;</span><span>Proposed Changes</span>
 
