@@ -46,21 +46,21 @@
 	    XSD
 	       APP-11C-ch1 (Symbolic Link)
 	          Consolidated
-	              composites.xsd
-		      fields.xsd
-		      messages.xsd
-		      sets.xsd
+	              **composites.xsd**
+		      **fields.xsd**
+		      **messages.xsd**
+		      **sets.xsd**
 		 Messages  - NATO MTF Source XML Schema
 		 APP-11C-GoE (Symbolic Link)
-			SeparateMessages: Target for directories for separate XML Schema
-			SeparateMessagesUnified: Target for unified XML Schema
-			natomtf_goe_fields.xsd
-			natomtf_goe_messages.xsd
-			natomtf_goe_segments.xsd
-			natomtf_goe_sets.xsd
+			**SeparateMessages**: Target for directories for separate XML Schema
+			**SeparateMessagesUnified**: Target for unified XML Schema
+			**natomtf_goe_fields.xsd**
+			**natomtf_goe_messages.xsd**
+			**natomtf_goe_segments.xsd**
+			**natomtf_goe_sets.xsd**
 	          Deconflicted (Symbolic Link)
-			Segment_Name_Changes.xml - copy from USMTF
-			Set_Name_Changes.xml - copy from USMTF
+			**Segment_Name_Changes.xml** - copy from USMTF
+			**Set_Name_Changes.xml** - copy from USMTF
 		  Normalized (Symbolic Link)
 			Decimals.xsd
 			Enumerations.xsd
@@ -86,25 +86,25 @@
     USMTF
 	    XSD
 	       Baseline_Schema (Symbolic Link)
-	       composites.xsd
-	       fields.xsd
-	       messages.xsd
-	       sets.xsd
-	       IC-ISM-v2.xsd
+	           composites.xsd
+	               fields.xsd
+	               messages.xsd
+	               sets.xsd
+	               IC-ISM-v2.xsd
 	       Deconflicted (Symbolic Link)
 	               M2014-10-C0-F Segment Deconfliction.xlsx
 		       M201503C0VF-Set Deconfliction.xlsx
 		       Segment_DeconflictionEXCEL.xml
-		       Segment_Name_Changes.xml
+		       **Segment_Name_Changes.xml**
 		       Set_DeconflictionEXCEL.xml
-		       Set_Name_Changes.xml
+		       **Set_Name_Changes.xml**
 	       GoE_Schema (Symbolic Link)
-		      SeparateMessages: Target for directories for separate XML Schema
-		      SeparateMessagesUnified: Target for unified XML Schema
-		      GoE_fields.xsd
-		      GoE_messages.xsd
-		      GoE_segments.xsd
-		      GoE_sets.xsd
+		      **SeparateMessages**: Target for directories for separate XML Schema
+		      **SeparateMessagesUnified**: Target for unified XML Schema
+		      **GoE_fields.xsd**
+		      **GoE_messages.xsd**
+		      **GoE_segments.xsd**
+		      **GoE_sets.xsd**
 		      IC-ISM-v2.xsd
 		Normalized (Symbolic Link)
 		      Decimals.xsd
