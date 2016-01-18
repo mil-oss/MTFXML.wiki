@@ -43,7 +43,7 @@ All reference implementations in this project rely on re-factored and consolidat
 
 An Integrated Development Environment (IDE) or command line tool is required to complete this step manually.  Instructions for executing this process are provided here:
 
-LINK TBD.
+https://github.com/mil-oss/MTFXML/wiki/MTF-XML-RE-FACTOR-PROCESS
 
 Web Based XML Schema Generation Tools
 
