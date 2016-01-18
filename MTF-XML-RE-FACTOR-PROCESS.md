@@ -4,7 +4,7 @@
 
 <span>&nbsp;&nbsp;&nbsp;b.&nbsp;</span><span>The Strings.xsl, Numerics.xsl, and Enumerations.xsl scripts can be executed in any order. Results are written to the USMTF/XSD/Normalized directory.</span>
 
-<span>&nbsp;c.&nbsp;</span><span>The XSLT scripts to generate the normalized simpleTypes are located in the USMTF/XSLT/Normalization directory. Data products are located in the USMTF/XSD/Normalized/work directory.</span>
+<span>&nbsp;c.&nbsp;</span><span>The XSLT scripts to generate the normalized simpleTypes are located in the USMTF/XSLT/Normalization directory.</span>
 
 <span>&nbsp;d.&nbsp;</span><span>The GoE_Fields.xsl script consolidates the Strings.xsd, Integers.xsd, Decimals.xsd and Enumerations.xsd files into the GoE_field.xsd document which is stored in the USMTF/XSD/GoE_Schema directory.</span>
 
