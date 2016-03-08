@@ -85,7 +85,7 @@
 			Strings.xsl
     USMTF
 	    XSD
-	       Baseline_Schema (Symbolic Link)
+	       Baseline_Schemas (Symbolic Link)
 	           composites.xsd
 	               fields.xsd
 	               messages.xsd
