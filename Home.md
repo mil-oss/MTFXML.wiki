@@ -29,13 +29,13 @@ USMTF:  https://disa.deps.mil/ext/cop/JINTACCS/USMTF/default.aspx
 
 NATO MTF: https://nhqc3s.hq.nato.int/default.aspx
 
-Required baseline USMTF files are proved in a zip file containing (5) XML files: messages.xsd, sets.xsd, composites.xsd, fields.xsd, and ISM.xsd.  NATO MTF schema are proved as individual message sets in directories with (4) files: messages.xsd, sets.xsd, composites.xsd and fields.xsd.
+Required baseline USMTF files are proved in a zip file containing (5) XML files: messages.xsd, sets.xsd, composites.xsd, fields.xsd, and IC-ISM-v2.xsd.  NATO MTF schema are proved as individual message sets in directories with (4) files: messages.xsd, sets.xsd, composites.xsd and fields.xsd.
 
 ##XML SCHEMA RE-FACTORING
 
 The naming and design rules for the baseline XML Schema for these MIL STDs are part of the specification.  The objectives of this project are to normalize, optimize, streamline and align these XML Schema for use in web services, achieve alignment with the emergent National Information Exchange Model (NIEM) methodology which is used for many non military purposes, and generally employ best practices for XML schema aware implementations.
 
-NIEM specifies Naming and Design Rules (NDR) which employ the Garden of Eden schema design pattern and require naming patterns which are not part of the current MIL STD specifications.  The re-factor required to obtain equivalent XML Schema which meet these requirements is accomplished using XSLT.  These  files are provided in the source code.
+NIEM specifies Naming and Design Rules (NDR) which employ the Garden of Eden schema design pattern and require naming patterns which are not part of the current MIL STD specifications.  The re-factor required to obtain equivalent XML Schema which meet these requirements is accomplished using XSLT.  These files are provided in the source code.
 
 All reference implementations in this project rely on re-factored and consolidated XML schema that must be produced by applying the provided XSLTs to the baseline XML schema.  This project is monitored by representatives from the US and NATO configuration management teams who will introduce recommended updates to the standards based on the advantages that may be demonstrated by reference implementations.  Developers are encouraged to use the forum on this project to communicate suggestions and recommendations to inform the process.
 
@@ -62,5 +62,4 @@ LINK TBD.
 This is a prototype extension of the viewer which is meant to allow maintainers and users to propose content and format changes in context of the messages and components.  This will employ forum based interaction in order to achieve consensus by service and nation representatives for approval and implementation.  Once a change request is approved or deferred, these interactions can be preserved for an official record and the alteration can be implemented directly on the XML Schema or component.  This is a planned functionality which will rely on a major shift to native XML driven configuration management tools from the current tools which employ relational databases.
 
 LINK TBD.
-
 
