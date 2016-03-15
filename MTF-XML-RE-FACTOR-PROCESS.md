@@ -155,7 +155,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(b)&nbsp;&nbsp;</span><span>Proposed SimpleType Normalizations: </span>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span><u>1</u>.&nbsp;&nbsp;</span><span><u>USMTF</u>: &nbsp;&nbsp;USMTF_NormalizedSimpleTypes.xsd</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span><u>1</u>.&nbsp;&nbsp;</span><span><u>USMTF</u>: &nbsp;&nbsp;XSD/Normalized/NormalizedSimpleTypes.xsd</span>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span><u>2</u>.&nbsp;&nbsp;</span><span><u>NATO MTF</u>:  &nbsp;&nbsp;NATO_NormalizedSimpleTypes.xsd</span>
 
@@ -179,13 +179,13 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>b.</span>&nbsp;&nbsp;<span>Generate Re-Factor XML Schema</span> 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(1)&nbsp;&nbsp;</span>&nbsp;&nbsp;<span>Run XSLT:&nbsp;&nbsp; XLST/USMTF_GoE/GoE_fields.xsl</span> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(1)&nbsp;&nbsp;</span>&nbsp;&nbsp;<span>Run XSLT:&nbsp;&nbsp; XSLT/USMTF_GoE/GoE_fields.xsl</span> 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(2)&nbsp;&nbsp;</span><span>Run XSLT: &nbsp;&nbsp;XLST/USMTF_GoE/GoE_sets.xsl</span> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(2)&nbsp;&nbsp;</span><span>Run XSLT: &nbsp;&nbsp;XSLT/USMTF_GoE/GoE_sets.xsl</span> 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(3)&nbsp;&nbsp;</span><span>Run XSLT: &nbsp;&nbsp;XLST/USMTF_GoE/GoE_segments.xsl</span> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(3)&nbsp;&nbsp;</span><span>Run XSLT: &nbsp;&nbsp;XSLT/USMTF_GoE/GoE_segments.xsl</span> 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(4)&nbsp;&nbsp;</span><span>Run XSLT: &nbsp;&nbsp;XLST/USMTF_GoE/GoE_messages.xsl</span> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(4)&nbsp;&nbsp;</span><span>Run XSLT: &nbsp;&nbsp;XSLT/USMTF_GoE/GoE_messages.xsl</span> 
 
 <span>5.&nbsp;&nbsp;</span><u>Refactored NATO XML Schema Generation</u> 
 
