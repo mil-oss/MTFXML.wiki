@@ -86,7 +86,7 @@
     USMTF
 	    XSD
 	       Baseline_Schemas (Symbolic Link)
-	           composites.xsd
+	               composites.xsd
 	               fields.xsd
 	               messages.xsd
 	               sets.xsd
@@ -179,13 +179,13 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>b.</span>&nbsp;&nbsp;<span>Generate Re-Factor XML Schema</span> 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(1)&nbsp;&nbsp;</span>&nbsp;&nbsp;<span>Run XSLT:&nbsp;&nbsp; APP-11C-GoE/NATO_GoE_fields.xsl</span> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(1)&nbsp;&nbsp;</span>&nbsp;&nbsp;<span>Run XSLT:&nbsp;&nbsp; XLST/USMTF_GoE/GoE_fields.xsl</span> 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(2)&nbsp;&nbsp;</span><span>Run XSLT: &nbsp;&nbsp;APP-11C-GoE/NATO_GoE_sets.xsl</span> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(2)&nbsp;&nbsp;</span><span>Run XSLT: &nbsp;&nbsp;XLST/USMTF_GoE/GoE_sets.xsl</span> 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(3)&nbsp;&nbsp;</span><span>Run XSLT: &nbsp;&nbsp;APP-11C-GoE/NATO_GoE_segments.xsl</span> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(3)&nbsp;&nbsp;</span><span>Run XSLT: &nbsp;&nbsp;XLST/USMTF_GoE/GoE_segments.xsl</span> 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(4)&nbsp;&nbsp;</span><span>Run XSLT: &nbsp;&nbsp;APP-11C-GoE/NATO_GoE_messages.xsl</span> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>(4)&nbsp;&nbsp;</span><span>Run XSLT: &nbsp;&nbsp;XLST/USMTF_GoE/GoE_messages.xsl</span> 
 
 <span>5.&nbsp;&nbsp;</span><u>Refactored NATO XML Schema Generation</u> 
 
