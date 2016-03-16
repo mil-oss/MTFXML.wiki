@@ -85,20 +85,20 @@
 			Strings.xsl
     USMTF
 	    XSD
-	       Baseline_Schemas (Symbolic Link)
+	       Baseline_Schema (**https://software.forge.mil/integration/viewvc/viewvc.cgi/USMTF/XSD/Baseline_Schema/?root=mtfxml&system=exsy1002**)
 	               composites.xsd
 	               fields.xsd
 	               messages.xsd
 	               sets.xsd
 	               IC-ISM-v2.xsd
-	       Deconflicted (Symbolic Link)
+	       Deconflicted (**https://software.forge.mil/integration/viewvc/viewvc.cgi/USMTF/XSD/Deconflicted/?root=mtfxml&system=exsy1002**)
 	               M2014-10-C0-F Segment Deconfliction.xlsx
 		       M201503C0VF-Set Deconfliction.xlsx
 		       Segment_DeconflictionEXCEL.xml
 		       **Segment_Name_Changes.xml**
 		       Set_DeconflictionEXCEL.xml
 		       **Set_Name_Changes.xml**
-	       GoE_Schema (Symbolic Link)
+	       GoE_Schema (**https://software.forge.mil/integration/viewvc/viewvc.cgi/USMTF/XSD/GoE_Schema/?root=mtfxml&system=exsy1002**)
 		      **SeparateMessages**: Target for directories for separate XML Schema
 		      **SeparateMessagesUnified**: Target for unified XML Schema
 		      **GoE_fields.xsd**
@@ -106,7 +106,7 @@
 		      **GoE_segments.xsd**
 		      **GoE_sets.xsd**
 		      IC-ISM-v2.xsd
-		Normalized (Symbolic Link)
+		Normalized (https://software.forge.mil/integration/viewvc/viewvc.cgi/USMTF/XSD/Normalized/?root=mtfxml&system=exsy1002)
 		      Decimals.xsd
 		      Enumerations.xsd
 	              IC-ISM-v2.xsd
