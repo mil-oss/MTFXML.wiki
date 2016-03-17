@@ -41,10 +41,13 @@
 &nbsp;&nbsp;&nbsp;&nbsp;<span>(1)&nbsp;&nbsp;</span><span>The public files can be downloaded from https://github.com/mil-oss/MTFXML as a .zip file and extracted.  Symbolic links must be added as indicated.  Only required directories are included.  Generated files are indicated with **.  Linked resources can be downloaded by authorized users in the XML-MTF Refactor Project/Refactor_Resources directory in the Contribution Library of the DISA USMTF site at: https://disa.deps.mil/ext/cop/jintaccs/USMTF.&nbsp;&nbsp; NATO resources are posted in the RPS area of the MTF CaT page at https://nhqc3s.hq.nato.int. </span>  
 
 &nbsp;&nbsp;&nbsp;&nbsp;<span>(2)&nbsp;&nbsp;</span><span>Public File Organization</span>
-
+<pre>
+  <code>
         NATO_MTF
-	    XSD
-	       APP-11C-ch1 (Symbolic Link)
+          XSD
+  </code>
+</pre>
+	    	       APP-11C-ch1 (Symbolic Link)
 	          Consolidated
 	              **composites.xsd**
 		      **fields.xsd**
