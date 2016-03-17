@@ -45,6 +45,12 @@
   <code>
         NATO_MTF
           XSD
+           [APP-11C-ch1](http://test.com)
+          Consolidated
+	      **composites.xsd**
+	      **fields.xsd**
+	      **messages.xsd**
+	      **sets.xsd**
   </code>
 </pre>
 	    	       APP-11C-ch1 (Symbolic Link)
