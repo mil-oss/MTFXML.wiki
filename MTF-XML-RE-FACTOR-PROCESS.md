@@ -42,103 +42,92 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;<span>(2)&nbsp;&nbsp;</span><span>Public File Organization</span>
 <pre>
-  <code>
-        NATO_MTF
-          XSD
-  </code>
+	|--NATO_MTF
+		|-- XSD
+			|-- APP-11C-ch1 (Symbolic Link)
+				|-- Consolidated
+					|-- **composites.xsd**
+					|-- **fields.xsd**
+					|-- **messages.xsd**
+					|-- **sets.xsd**
+				|-- Messages - NATO MTF Source XML Schema 
+			|-- APP-11C-GoE (Symbolic Link)
+				|-- **SeparateMessages**: Target for directories for separate XML Schema
+				|-- **SeparateMessagesUnified**: Target for unified XML Schema
+					|-- **natomtf_goe_fields.xsd**
+					|-- **natomtf_goe_messages.xsd**
+					|-- **natomtf_goe_segments.xsd**
+					|-- **natomtf_goe_sets.xsd**
+			|-- Deconflicted (Symbolic Link)
+				|-- **Segment_Name_Changes.xml** - copy from USMTF
+				|-- **Set_Name_Changes.xml** - copy from USMTF
+			|-- Normalized (Symbolic Link)
+				|-- Decimals.xsd
+				|-- Enumerations.xsd
+				|-- Integers.xsd
+				|-- NormalizedSimpleTypes.xsd
+				|-- Strings.xsd
+		|-- XSLT
+			|-- APP-11C-ch1
+				|-- ConsolidateComposites.xsl
+				|-- ConsolidateFields.xsl
+				|-- ConsolidateMessages.xsl
+				|-- ConsolidateSets.xsl
+				|-- MessageList.xsl
+			|-- APP-11C-GoE
+				|-- NATO_GoE_Fields.xsl
+				|-- NATO_GoE_Messages.xsl
+				|-- NATO_GoE_Segments.xsl
+				|-- NATO_GoE_Sets.xsl
+			|-- Normalization
+				|-- Enumerations.xsl
+				|-- Numerics.xsl
+				|-- Strings.xsl
+
+	|-- USMTF
+		|-- XSD
+			|-- <i><a href="https://software.forge.mil/integration/viewvc/viewvc.cgi/USMTF/XSD/Baseline_Schema/?root=mtfxml&system=exsy1002">Baseline_Schema</a></i>
+				|-- composites.xsd
+				|-- fields.xsd
+				|-- messages.xsd
+				|-- sets.xsd
+				|-- IC-ISM-v2.xsd
+			|-- <i><a href="https://software.forge.mil/integration/viewvc/viewvc.cgi/USMTF/XSD/Deconflicted/?root=mtfxml&system=exsy1002">Deconflicted</a></i>
+				|-- M2014-10-C0-F Segment Deconfliction.xlsx
+				|-- M201503C0VF-Set Deconfliction.xlsx
+				|-- Segment_DeconflictionEXCEL.xml
+				|-- **Segment_Name_Changes.xml**
+				|-- Set_DeconflictionEXCEL.xml
+				|-- **Set_Name_Changes.xml**
+			|-- <i><a href="https://software.forge.mil/integration/viewvc/viewvc.cgi/USMTF/XSD/GoE_Schema/?root=mtfxml&system=exsy1002">GoE_Schema</a></i>		
+				|-- **SeparateMessages**: Target for directories for separate XML Schema
+				|-- **SeparateMessagesUnified**: Target for unified XML Schema
+				|-- **GoE_fields.xsd**
+				|-- **GoE_messages.xsd**
+				|-- **GoE_segments.xsd**
+				|-- **GoE_sets.xsd**
+				|-- IC-ISM-v2.xsd
+			|-- <i><a href="https://software.forge.mil/integration/viewvc/viewvc.cgi/USMTF/XSD/Normalized/?root=mtfxml&system=exsy1002">Normalized</a></i>	
+				|-- Decimals.xsd
+				|-- Enumerations.xsd
+				|-- IC-ISM-v2.xsd
+				|-- Integers.xsd
+				|-- NormalizedSimpleTypes.xsd
+				|-- Strings.xsd
+		|-- XSLT
+			|-- Deconfliction
+				|-- SegmentsSpreadsheetToXML.xsl
+				|-- SetsSpreadsheetToXML.xsl
+			|-- Normalization
+				|-- Enumerations.xsl
+				|-- Numerics.xsl
+				|-- Strings.xsl
+			|-- USMTF_GoE
+				|-- GoE_fields.xsl
+				|-- GoE_messages.xsl
+				|-- GoE_segments.xsl
+				|-- GoE_sets.xsl
 </pre>
-           [APP-11C-ch1](http://test.com)
-<pre>
-  <code>
-          Consolidated
-	      **composites.xsd**
-	      **fields.xsd**
-	      **messages.xsd**
-	      **sets.xsd**
-  </code>
-</pre>
-	    	       APP-11C-ch1 (Symbolic Link)
-	          Consolidated
-	              **composites.xsd**
-		      **fields.xsd**
-		      **messages.xsd**
-		      **sets.xsd**
-		 Messages  - NATO MTF Source XML Schema
-		 APP-11C-GoE (Symbolic Link)
-			**SeparateMessages**: Target for directories for separate XML Schema
-			**SeparateMessagesUnified**: Target for unified XML Schema
-			**natomtf_goe_fields.xsd**
-			**natomtf_goe_messages.xsd**
-			**natomtf_goe_segments.xsd**
-			**natomtf_goe_sets.xsd**
-	          Deconflicted (Symbolic Link)
-			**Segment_Name_Changes.xml** - copy from USMTF
-			**Set_Name_Changes.xml** - copy from USMTF
-		  Normalized (Symbolic Link)
-			Decimals.xsd
-			Enumerations.xsd
-			Integers.xsd
-			NormalizedSimpleTypes.xsd
-			Strings.xsd
-	    XSLT
-		    APP-11C-ch1
-			ConsolidateComposites.xsl
-			ConsolidateFields.xsl
-			ConsolidateMessages.xsl
-			ConsolidateSets.xsl
-			MessageList.xsl
-		        APP-11C-GoE
-		NATO_GoE_Fields.xsl
-		        NATO_GoE_Messages.xsl
-			NATO_GoE_Segments.xsl
-			NATO_GoE_Sets.xsl
-		    Normalization
-		        Enumerations.xsl
-			Numerics.xsl
-			Strings.xsl
-    USMTF
-	    XSD
-	       Baseline_Schema (https://software.forge.mil/integration/viewvc/viewvc.cgi/USMTF/XSD/Baseline_Schema/?root=mtfxml&system=exsy1002)
-	               composites.xsd
-	               fields.xsd
-	               messages.xsd
-	               sets.xsd
-	               IC-ISM-v2.xsd
-	       Deconflicted (https://software.forge.mil/integration/viewvc/viewvc.cgi/USMTF/XSD/Deconflicted/?root=mtfxml&system=exsy1002)
-	               M2014-10-C0-F Segment Deconfliction.xlsx
-		       M201503C0VF-Set Deconfliction.xlsx
-		       Segment_DeconflictionEXCEL.xml
-		       **Segment_Name_Changes.xml**
-		       Set_DeconflictionEXCEL.xml
-		       **Set_Name_Changes.xml**
-	       GoE_Schema (https://software.forge.mil/integration/viewvc/viewvc.cgi/USMTF/XSD/GoE_Schema/?root=mtfxml&system=exsy1002)
-		      **SeparateMessages**: Target for directories for separate XML Schema
-		      **SeparateMessagesUnified**: Target for unified XML Schema
-		      **GoE_fields.xsd**
-		      **GoE_messages.xsd**
-		      **GoE_segments.xsd**
-		      **GoE_sets.xsd**
-		      IC-ISM-v2.xsd
-		Normalized (https://software.forge.mil/integration/viewvc/viewvc.cgi/USMTF/XSD/Normalized/?root=mtfxml&system=exsy1002)
-		      Decimals.xsd
-		      Enumerations.xsd
-	              IC-ISM-v2.xsd
-		      Integers.xsd
-		      NormalizedSimpleTypes.xsd
-		      Strings.xsd
-	    XSLT
-	        Deconfliction
-		      SegmentsSpreadsheetToXML.xsl
-		      SetsSpreadsheetToXML.xsl
-	        Normalization
-		      Enumerations.xsl
-		      Numerics.xsl
-		      Strings.xsl
-	        USMTF_GoE
-	              GoE_fields.xsl
-		      GoE_messages.xsl
-	              GoE_segments.xsl
-		      GoE_sets.xsl
 
 &nbsp;<span>c.&nbsp;&nbsp;</span><span>Proposed Changes</span>
 
