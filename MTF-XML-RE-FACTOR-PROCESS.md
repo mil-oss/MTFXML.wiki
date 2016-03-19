@@ -44,24 +44,25 @@
 <pre>
 	|--NATO_MTF
 		|-- XSD
-			|-- APP-11C-ch1 (Symbolic Link)
+			|-- <b><i><a href="https://software.forge.mil/integration/viewvc/viewvc.cgi/NATO_MTF/XSD/APP-11C-ch1/?root=mtfxml&system=exsy1002">APP-11C-ch1</a></i></b>
 				|-- Consolidated
 					|-- **composites.xsd**
 					|-- **fields.xsd**
 					|-- **messages.xsd**
 					|-- **sets.xsd**
 				|-- Messages - NATO MTF Source XML Schema 
-			|-- APP-11C-GoE (Symbolic Link)
+			|-- <b><i><a href="https://software.forge.mil/integration/viewvc/viewvc.cgi/NATO_MTF/XSD/APP-11C-GoE/?root=mtfxml&system=exsy1002">APP-11C-GoE</a></i></b>
 				|-- **SeparateMessages**: Target for directories for separate XML Schema
 				|-- **SeparateMessagesUnified**: Target for unified XML Schema
 					|-- **natomtf_goe_fields.xsd**
 					|-- **natomtf_goe_messages.xsd**
 					|-- **natomtf_goe_segments.xsd**
 					|-- **natomtf_goe_sets.xsd**
-			|-- Deconflicted (Symbolic Link)
+			|-- <b><i><a href="https://software.forge.mil/integration/viewvc/viewvc.cgi/NATO_MTF/XSD/Deconflicted/?root=mtfxml&system=exsy1002">Deconflicted</a></i></b>
 				|-- **Segment_Name_Changes.xml** - copy from USMTF
 				|-- **Set_Name_Changes.xml** - copy from USMTF
 			|-- Normalized (Symbolic Link)
+<b><i><a href="https://software.forge.mil/integration/viewvc/viewvc.cgi/NATO_MTF/XSD/Normalized/?root=mtfxml&system=exsy1002">Normalized</a></i></b>
 				|-- Decimals.xsd
 				|-- Enumerations.xsd
 				|-- Integers.xsd
