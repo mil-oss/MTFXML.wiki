@@ -61,8 +61,7 @@
 			|-- <b><i><a href="https://software.forge.mil/integration/viewvc/viewvc.cgi/NATO_MTF/XSD/Deconflicted/?root=mtfxml&system=exsy1002">Deconflicted</a></i></b>
 				|-- **Segment_Name_Changes.xml** - copy from USMTF
 				|-- **Set_Name_Changes.xml** - copy from USMTF
-			|-- Normalized (Symbolic Link)
-<b><i><a href="https://software.forge.mil/integration/viewvc/viewvc.cgi/NATO_MTF/XSD/Normalized/?root=mtfxml&system=exsy1002">Normalized</a></i></b>
+			|-- <b><i><a href="https://software.forge.mil/integration/viewvc/viewvc.cgi/NATO_MTF/XSD/Normalized/?root=mtfxml&system=exsy1002">Normalized</a></i></b>
 				|-- Decimals.xsd
 				|-- Enumerations.xsd
 				|-- Integers.xsd
