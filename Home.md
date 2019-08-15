@@ -27,7 +27,7 @@ USMTF:  https://disa.deps.mil/ext/cop/JINTACCS/USMTF/default.aspx
 
 NATO MTF: https://nhqc3s.hq.nato.int/default.aspx
 
-Required baseline USMTF files are proved in a zip file containing (5) XML files: messages.xsd, sets.xsd, composites.xsd, fields.xsd, and IC-ISM-v2.xsd.  NATO MTF schema are proved as individual message sets in directories with (4) files: messages.xsd, sets.xsd, composites.xsd and fields.xsd.
+Required baseline USMTF files are provided in a zip file containing (5) XML files: messages.xsd, sets.xsd, composites.xsd, fields.xsd, and IC-ISM-v2.xsd.  NATO MTF schema are provided as individual message sets in directories with (4) files each: messages.xsd, sets.xsd, composites.xsd and fields.xsd.
 
 ##XML SCHEMA RE-FACTORING
 
