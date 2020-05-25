@@ -22,7 +22,7 @@
 >>
 >> - (2)  Choice.  Substitution Groups make it possible to add additional alternatives, whereas the W3C XML Schema Choice element (xs:choice) cannot be extended.  For implementation, when extension of alternative content is prohibited, it is expected that Substitution Groups will be converted to Choice elements.
 >>
->> - (3)  MTF Considerations.  When alternative content is represented within an XML Element definition, has a "Position Name" this structure is preserved with an Alternative Content type and  element.  Unnamed alternatives are represented using Abstract Substitution Groups.
+>> - (3)  MTF Considerations.  When alternative content is represented within an XML Element definition and has a "Position Name" this structure is preserved with an Alternative Content type and  element.  Unnamed alternatives are represented using Abstract Substitution Groups.
 >>
 >> - (a)  Named Alternatives.   In the Reference Schema, the Alternative Content contains a reference to the Abstract Substitution Group.  For implementation the Alternative Content type will contain the W3C Choice structure.
 >>
